@@ -1,0 +1,149 @@
+API VERSION: 1.2
+API SOURCE: NASA/JPL Horizons API
+
+*******************************************************************************
+ Revised: June 02, 2025                 Mars                            499 / 4
+ 
+ PHYSICAL DATA (updated 2025-Jun-02):
+  Vol. mean radius (km) = 3389.92+-0.04   Density (g/cm^3)      =  3.933(5+-4)
+  Mass x10^23 (kg)      =    6.4171       Flattening, f         =  1/169.779
+  Volume (x10^10 km^3)  =   16.318        Equatorial radius (km)=  3396.19
+  Sidereal rot. period  =   24.622962 hr  Sid. rot. rate, rad/s =  0.0000708822 
+  Mean solar day (sol)  =   88775.24415 s Polar gravity m/s^2   =  3.758
+  Core radius (km)      = ~1700           Equ. gravity  m/s^2   =  3.71
+  Geometric Albedo      =    0.150                                              
+
+  GM (km^3/s^2)         = 42828.375662    Mass ratio (Sun/Mars) = 3098703.59
+  GM 1-sigma (km^3/s^2) = +- 0.00028      Mass of atmosphere, kg= ~ 2.5 x 10^16
+  Mean temperature (K)  =  210            Atmos. pressure (bar) =    0.0056 
+  Obliquity to orbit    =   25.19 deg     Max. angular diam.    =  17.9"
+  Mean sidereal orb per =    1.88081578 y Visual mag. V(1,0)    =  -1.52
+  Mean sidereal orb per =  686.98 d       Orbital speed,  km/s  =  24.13
+  Hill's sphere rad. Rp =  319.8          Escape speed, km/s    =   5.027
+                                 Perihelion  Aphelion    Mean
+  Solar Constant (W/m^2)         717         493         589
+  Maximum Planetary IR (W/m^2)   470         315         390
+  Minimum Planetary IR (W/m^2)    30          30          30
+*******************************************************************************
+
+
+*******************************************************************************
+Ephemeris / API_USER Mon Dec 14 04:21:24 2026 Pasadena, USA      / Horizons
+*******************************************************************************
+Target body name: Mars (499)                      {source: mar099}
+Center body name: Sun (10)                        {source: DE441}
+Center-site name: BODY CENTER
+*******************************************************************************
+Start time      : A.D. 2026-Dec-14 00:00:00.0000 TDB
+Stop  time      : A.D. 2027-Jan-13 00:00:00.0000 TDB
+Step-size       : 1440 minutes
+*******************************************************************************
+Center geodetic : 0.0, 0.0, 0.0                   {E-lon(deg),Lat(deg),Alt(km)}
+Center cylindric: 0.0, 0.0, 0.0                   {E-lon(deg),Dxy(km),Dz(km)}
+Center radii    : 695700.0, 695700.0, 695700.0 km {Equator_a, b, pole_c}
+Output units    : AU-D
+Calendar mode   : Mixed Julian/Gregorian
+Output type     : GEOMETRIC cartesian states
+Output format   : 2 (position and velocity)
+Reference frame : Ecliptic of J2000.0
+*******************************************************************************
+            JDTDB,            Calendar Date (TDB),                      X,                      Y,                      Z,                     VX,                     VY,                     VZ,
+**************************************************************************************************************************************************************************************************
+$$SOE
+2461388.500000000, A.D. 2026-Dec-14 00:00:00.0000, -8.263492615509457E-01,  1.409148963970630E+00,  4.979231917567893E-02, -1.154242433045844E-02, -5.888310367885952E-03,  1.596084070200852E-04,
+2461389.500000000, A.D. 2026-Dec-15 00:00:00.0000, -8.378635644988781E-01,  1.403212982652194E+00,  4.995023887911983E-02, -1.148606469037475E-02, -5.983563130660685E-03,  1.562300138268057E-04,
+2461390.500000000, A.D. 2026-Dec-16 00:00:00.0000, -8.493211579330696E-01,  1.397182016671108E+00,  5.010477723184120E-02, -1.142900611052376E-02, -6.078279104745090E-03,  1.528457277884185E-04,
+2461391.500000000, A.D. 2026-Dec-17 00:00:00.0000, -8.607213454076441E-01,  1.391056604594760E+00,  5.025592844327167E-02, -1.137125356950506E-02, -6.172454715354766E-03,  1.494557510556809E-04,
+2461392.500000000, A.D. 2026-Dec-18 00:00:00.0000, -8.720634354387967E-01,  1.384837288547757E+00,  5.040368691905232E-02, -1.131281203568139E-02, -6.266086434110248E-03,  1.460602840173660E-04,
+2461393.500000000, A.D. 2026-Dec-19 00:00:00.0000, -8.833467414947183E-01,  1.378524614172378E+00,  5.054804725975341E-02, -1.125368645631657E-02, -6.359170770420037E-03,  1.426595207331754E-04,
+2461394.500000000, A.D. 2026-Dec-20 00:00:00.0000, -8.945705819861987E-01,  1.372119130590639E+00,  5.068900426000163E-02, -1.119388175830679E-02, -6.451704266346557E-03,  1.392536495633303E-04,
+2461395.500000000, A.D. 2026-Dec-21 00:00:00.0000, -9.057342802570145E-01,  1.365621390368308E+00,  5.082655290765113E-02, -1.113340285779149E-02, -6.543683496026021E-03,  1.358428576502894E-04,
+2461396.500000000, A.D. 2026-Dec-22 00:00:00.0000, -9.168371645734597E-01,  1.359031949479494E+00,  5.096068838262623E-02, -1.107225466837433E-02, -6.635105064051500E-03,  1.324273348707206E-04,
+2461397.500000000, A.D. 2026-Dec-23 00:00:00.0000, -9.278785681137868E-01,  1.352351367270584E+00,  5.109140605569210E-02, -1.101044210267232E-02, -6.725965605282811E-03,  1.290072747172309E-04,
+2461398.500000000, A.D. 2026-Dec-24 00:00:00.0000, -9.388578289585983E-01,  1.345580206423979E+00,  5.121870148763589E-02, -1.094797006803156E-02, -6.816261792366414E-03,  1.255828720141011E-04,
+2461399.500000000, A.D. 2026-Dec-25 00:00:00.0000, -9.497742900817531E-01,  1.338719032922919E+00,  5.134257042874014E-02, -1.088484345945421E-02, -6.905990345222061E-03,  1.221543189999020E-04,
+2461400.500000000, A.D. 2026-Dec-26 00:00:00.0000, -9.606272993402989E-01,  1.331768416017820E+00,  5.146300881790053E-02, -1.082106715493106E-02, -6.995148027979576E-03,  1.187218030755518E-04,
+2461401.500000000, A.D. 2026-Dec-27 00:00:00.0000, -9.714162094631682E-01,  1.324728928193210E+00,  5.158001278120563E-02, -1.075664601677659E-02, -7.083731634866483E-03,  1.152855081176268E-04,
+2461402.500000000, A.D. 2026-Dec-28 00:00:00.0000, -9.821403780400146E-01,  1.317601145134455E+00,  5.169357863055032E-02, -1.069158489452134E-02, -7.171737980747887E-03,  1.118456164801016E-04,
+2461403.500000000, A.D. 2026-Dec-29 00:00:00.0000, -9.927991675113231E-01,  1.310385645694856E+00,  5.180370286282117E-02, -1.062588862683693E-02, -7.259163903114301E-03,  1.084023099111233E-04,
+2461404.500000000, A.D. 2026-Dec-30 00:00:00.0000, -1.003391945159219E+00,  1.303083011864188E+00,  5.191038215946758E-02, -1.055956204621932E-02, -7.346006269817116E-03,  1.049557712975010E-04,
+2461405.500000000, A.D. 2026-Dec-31 00:00:00.0000, -1.013918083097658E+00,  1.295693828738367E+00,  5.201361338585402E-02, -1.049260998486391E-02, -7.432261985503878E-03,  1.015061869742631E-04,
+2461406.500000000, A.D. 2027-Jan-01 00:00:00.0000, -1.024376958261713E+00,  1.288218684488785E+00,  5.211339359015956E-02, -1.042503727211064E-02, -7.517927993924311E-03,  9.805374536469675E-05,
+2461407.500000000, A.D. 2027-Jan-02 00:00:00.0000, -1.034767952396883E+00,  1.280658170330899E+00,  5.220972000219692E-02, -1.035684872198934E-02, -7.603001274460863E-03,  9.459863132234297E-05,
+2461408.500000000, A.D. 2027-Jan-03 00:00:00.0000, -1.045090452049138E+00,  1.273012880493587E+00,  5.230259003255026E-02, -1.028804912530252E-02, -7.687478835432101E-03,  9.114102271595522E-05,
+2461409.500000000, A.D. 2027-Jan-04 00:00:00.0000, -1.055343848555256E+00,  1.265283412190516E+00,  5.239200127192720E-02, -1.021864325533881E-02, -7.771357710007605E-03,  8.768109320270146E-05,
+2461410.500000000, A.D. 2027-Jan-05 00:00:00.0000, -1.065527538032548E+00,  1.257470365592808E+00,  5.247795149028186E-02, -1.014863587848913E-02, -7.854634954040174E-03,  8.421901723990632E-05,
+2461411.500000000, A.D. 2027-Jan-06 00:00:00.0000, -1.075640921368164E+00,  1.249574343801374E+00,  5.256043863569612E-02, -1.007803175939683E-02, -7.937307643851650E-03,  8.075497267325411E-05,
+2461412.500000000, A.D. 2027-Jan-07 00:00:00.0000, -1.085683404209158E+00,  1.241595952818591E+00,  5.263946083351044E-02, -1.000683565974978E-02, -8.019372879222176E-03,  7.728914013858900E-05,
+2461413.500000000, A.D. 2027-Jan-08 00:00:00.0000, -1.095654396953659E+00,  1.233535801520486E+00,  5.271501638593022E-02, -9.935052334231590E-03, -8.100827793954763E-03,  7.382170059240098E-05,
+2461414.500000000, A.D. 2027-Jan-09 00:00:00.0000, -1.105553314741911E+00,  1.225394501630272E+00,  5.278710377160101E-02, -9.862686525368420E-03, -8.181669562670208E-03,  7.035283229877914E-05,
+2461415.500000000, A.D. 2027-Jan-10 00:00:00.0000, -1.115379577446011E+00,  1.217172667692750E+00,  5.285572164459582E-02, -9.789742960006127E-03, -8.261895392272761E-03,  6.688270937587549E-05,
+2461416.500000000, A.D. 2027-Jan-11 00:00:00.0000, -1.125132609659088E+00,  1.208870917048624E+00,  5.292086883307018E-02, -9.716226349943687E-03, -8.341502507235641E-03,  6.341150285429022E-05,
+2461417.500000000, A.D. 2027-Jan-12 00:00:00.0000, -1.134811840685487E+00,  1.200489869808773E+00,  5.298254433830484E-02, -9.642141394190496E-03, -8.420488144815727E-03,  5.993938210677034E-05,
+2461418.500000000, A.D. 2027-Jan-13 00:00:00.0000, -1.144416704532223E+00,  1.192030148829549E+00,  5.304074733432309E-02, -9.567492782829321E-03, -8.498849560734458E-03,  5.646651636024406E-05,
+$$EOE
+**************************************************************************************************************************************************************************************************
+ 
+TIME
+
+  Barycentric Dynamical Time ("TDB" or T_eph) output was requested. This
+continuous coordinate time is equivalent to the relativistic proper time
+of a clock at rest in a reference frame co-moving with the solar system
+barycenter but outside the system's gravity well. It is the independent
+variable in the solar system relativistic equations of motion.
+
+  TDB runs at a uniform rate of one SI second per second and is independent
+of irregularities in Earth's rotation.
+ 
+CALENDAR SYSTEM
+
+  Mixed calendar mode was active such that calendar dates after AD 1582-Oct-15
+(if any) are in the modern Gregorian system. Dates prior to 1582-Oct-5 (if any)
+are in the Julian calendar system, which is automatically extended for dates
+prior to its adoption on 45-Jan-1 BC.  The Julian calendar is useful for
+matching historical dates. The Gregorian calendar more accurately corresponds
+to the Earth's orbital motion and seasons. A "Gregorian-only" calendar mode is
+available if such physical events are the primary interest.
+
+REFERENCE FRAME AND COORDINATES
+
+  Ecliptic at the standard reference epoch
+
+    Reference epoch: J2000.0
+    X-Y plane: adopted Earth orbital plane at the reference epoch
+               Note: IAU76 obliquity of 84381.448 arcseconds wrt ICRF X-Y plane
+    X-axis   : ICRF
+    Z-axis   : perpendicular to the X-Y plane in the directional (+ or -) sense
+               of Earth's north pole at the reference epoch.
+
+  Symbol meaning [1 au= 149597870.700 km, 1 day= 86400.0 s]:
+
+    JDTDB    Julian Day Number, Barycentric Dynamical Time
+      X      X-component of position vector (au)
+      Y      Y-component of position vector (au)
+      Z      Z-component of position vector (au)
+      VX     X-component of velocity vector (au/day)                           
+      VY     Y-component of velocity vector (au/day)                           
+      VZ     Z-component of velocity vector (au/day)                           
+
+ABERRATIONS AND CORRECTIONS
+
+ Geometric state vectors have NO corrections or aberrations applied.
+
+Computations by ...
+
+    Solar System Dynamics Group, Horizons On-Line Ephemeris System
+    4800 Oak Grove Drive, Jet Propulsion Laboratory
+    Pasadena, CA  91109   USA
+
+    General site: https://ssd.jpl.nasa.gov/
+    Mailing list: https://ssd.jpl.nasa.gov/email_list.html
+    System news : https://ssd.jpl.nasa.gov/horizons/news.html
+    User Guide  : https://ssd.jpl.nasa.gov/horizons/manual.html
+    Connect     : browser        https://ssd.jpl.nasa.gov/horizons/app.html#/x
+                  API            https://ssd-api.jpl.nasa.gov/doc/horizons.html
+                  command-line   telnet ssd.jpl.nasa.gov 6775
+                  e-mail/batch   https://ssd.jpl.nasa.gov/ftp/ssd/horizons_batch.txt
+                  scripts        https://ssd.jpl.nasa.gov/ftp/ssd/SCRIPTS
+    Inquiries   : Jon.D.Giorgini@jpl.nasa.gov
+*******************************************************************************
